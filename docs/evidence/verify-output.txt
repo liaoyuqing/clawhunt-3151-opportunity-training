@@ -1,0 +1,28 @@
+PASS  AC1 slide count in 28-32  |  slides=32
+PASS  AC1 every slide has a non-empty instructor note  |  empty=none
+PASS  AC1 notes are substantive (>=60 chars each)  |  short=none
+INFO  notes chars: min=119  max=292  avg=223.2  total=7141
+PASS  AC2 all 7 states appear  |  missing=none
+PASS  AC2 each state has its own >=5 item completion checklist  |  weak=none
+INFO  state -> pages: {"待分配": [7, 9, 10, 28], "匹配中": [7, 9, 10, 11, 19, 27, 28, 32], "待引荐": [7, 9, 11, 29], "跟进中": [9, 10, 28], "洽谈中": [9, 11, 12, 19, 30], "已成交": [9, 12], "已关闭": [9, 10, 12]}
+PASS  AC3 case stage present: 环节 1/5 · 需求  |  page=[28]
+PASS  AC3 case stage present: 环节 2/5 · 匹配  |  page=[29]
+PASS  AC3 case stage present: 环节 3/5 · 引荐  |  page=[30]
+PASS  AC3 case stage present: 环节 4/5 · 洽谈  |  page=[31]
+PASS  AC3 case stage present: 环节 5/5 · 结案  |  page=[32]
+PASS  AC3 case covers 5 stages on 5 pages  |  pages=[28, 29, 30, 31, 32]
+PASS  AC4 chapter has pages: 商机来源  |  pages=[3, 4, 5, 6, 7]
+PASS  AC4 chapter has pages: 状态流转与完成标准  |  pages=[3, 8, 9, 10, 11, 12]
+PASS  AC4 chapter has pages: 匹配候选复核  |  pages=[3, 13, 14, 15, 16]
+PASS  AC4 chapter has pages: 引荐简报与双方确认  |  pages=[3, 17, 18, 19]
+PASS  AC4 chapter has pages: 仅员工撮合流程  |  pages=[3, 20, 21]
+PASS  AC4 chapter has pages: 洽谈室安排与陪谈  |  pages=[3, 22, 23]
+PASS  AC4 chapter has pages: 结案与撮合证明  |  pages=[3, 24, 25]
+PASS  AC4 chapter has pages: 商机运营与匹配 Agent  |  pages=[3, 26, 27]
+PASS  AC4 8 chapter divider pages  |  pages=[4, 8, 13, 17, 20, 22, 24, 26]
+PASS  AC4 agenda lists the real chapter page numbers  |  divider_pages=[4, 8, 13, 17, 20, 22, 24, 26] toc pages listed=['P4', 'P8', 'P13', 'P17', 'P20', 'P22', 'P24', 'P26']
+PASS  AC5 PDF exists  |  opportunity-manager-training.pdf
+PASS  AC5 PDF page count equals slide count  |  pdf=32 slides=32
+PASS  HYG no token / sha / local address / template marker  |  hits=none
+
+RESULT: PASS (0 checks failed)

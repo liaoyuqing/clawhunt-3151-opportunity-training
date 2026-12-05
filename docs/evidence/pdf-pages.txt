@@ -1,0 +1,4 @@
+source: deck/opportunity-manager-training.pdf
+pages: 32
+page size: 959.95 x 540 pt
+bytes: 1156862
